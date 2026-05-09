@@ -1,0 +1,12 @@
+pandas
+numpy
+pillow
+opencv-python
+pytesseract
+google-generativeai
+python-dotenv
+pdfplumber
+PyPDF2
+google-api-python-client
+google-auth
+google-auth-oauthlib

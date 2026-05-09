@@ -1,0 +1,27 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+api_keys.env
+
+# Temporary Files
+data/temp/
+
+# Outputs
+outputs/
+
+# Notebook Cache
+.ipynb_checkpoints/
+
+# Gmail API Credentials
+credentials.json
+token.json
+
+# OS Junk
+.DS_Store
+Thumbs.db
